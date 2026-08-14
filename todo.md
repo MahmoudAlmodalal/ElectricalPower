@@ -8,6 +8,9 @@
 - [x] Inspect the GitHub Actions workflow status and Pages deployment status.
 - [x] Enable Pages from the repository Settings because the API token cannot change this setting.
 - [ ] Report the repository URL and the GitHub Pages URL or explain any remaining GitHub-side setup.
+- [ ] Diagnose the GitHub Pages 404 response and inspect the generated artifact paths.
+- [ ] Fix Vite base, SPA fallback, and asset URLs for the repository subpath.
+- [ ] Re-run deployment and verify the homepage and assets return successfully.
 - [x] Capture the latest failed GitHub Actions deployment error.
 - [x] Fix the Pages deployment configuration or repository Pages setting.
 - [x] Re-run the workflow and verify the published URL.
