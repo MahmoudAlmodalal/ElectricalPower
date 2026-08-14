@@ -8,3 +8,6 @@
 - [x] Inspect the GitHub Actions workflow status and Pages deployment status.
 - [ ] Enable Pages from the repository Settings because the API token cannot change this setting.
 - [ ] Report the repository URL and the GitHub Pages URL or explain any remaining GitHub-side setup.
+- [ ] Capture the latest failed GitHub Actions deployment error.
+- [ ] Fix the Pages deployment configuration or repository Pages setting.
+- [ ] Re-run the workflow and verify the published URL.
