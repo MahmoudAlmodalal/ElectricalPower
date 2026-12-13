@@ -1,17 +1,17 @@
 # VoltGrid Energy
 
-**VoltGrid Energy** is a premium static landing page for an electric power operating system. The interface translates complex grid infrastructure into a clear visual language built around warm ivory, charcoal ink, and the signature **Volt Lime** accent.
+**VoltGrid Energy** is a static landing-page concept for electric power monitoring. The interface translates complex grid infrastructure into a clear visual language built around warm ivory, charcoal ink, and the signature **Volt Lime** accent.
 
-The repository is intentionally named `voltgrid-energy` to communicate the product category and brand direction at a glance. It is built with React, Vite, Tailwind CSS, and GitHub Actions for GitHub Pages.
+The React and Vite site presents an illustrative dashboard and project information. It does not connect to a grid, process live telemetry, or control equipment.
 
 ## Local development
 
 ```bash
-pnpm install
-pnpm dev
+pnpm install --frozen-lockfile
+pnpm dev --host 127.0.0.1
 ```
 
-The application is a single-page experience with responsive navigation, anchor-based section routing, interactive CTA buttons, a signal-room dashboard illustration, and generated visual assets served through project asset storage.
+The application is a single-page experience with responsive navigation, anchor-based section routing, keyboard-accessible section links, a signal-room dashboard illustration, and generated visual assets served through project asset storage.
 
 ## Production build
 
@@ -24,7 +24,7 @@ The workflow in `.github/workflows/deploy-pages.yml` builds the static site and 
 
 ## GitHub Pages setup
 
-Create a GitHub repository named `voltgrid-energy`, push this project to the `main` branch, and enable **GitHub Actions** as the Pages deployment source under **Settings → Pages**. The included workflow requests the Pages write permissions and publishes the generated `dist/public` directory automatically.
+The configured Pages base path is `/ElectricalPower/`. The default build publishes no analytics collector. An owner can opt in for production by providing both a public HTTPS `VITE_ANALYTICS_ENDPOINT` (base URL) and `VITE_ANALYTICS_WEBSITE_ID`. Leave both unset for a demo or preview.
 
 ## Brand system
 
